@@ -1,0 +1,13 @@
+/home/lin/Workspace/Flutter-siva/expense_tracker_app/build/linux/x64/debug/bundle/expense_tracker_app
+/home/lin/Workspace/Flutter-siva/expense_tracker_app/build/linux/x64/debug/bundle/data/icudtl.dat
+/home/lin/Workspace/Flutter-siva/expense_tracker_app/build/linux/x64/debug/bundle/lib/libflutter_linux_gtk.so
+/home/lin/Workspace/Flutter-siva/expense_tracker_app/build/linux/x64/debug/bundle/data/flutter_assets/FontManifest.json
+/home/lin/Workspace/Flutter-siva/expense_tracker_app/build/linux/x64/debug/bundle/data/flutter_assets/AssetManifest.bin
+/home/lin/Workspace/Flutter-siva/expense_tracker_app/build/linux/x64/debug/bundle/data/flutter_assets/shaders/ink_sparkle.frag
+/home/lin/Workspace/Flutter-siva/expense_tracker_app/build/linux/x64/debug/bundle/data/flutter_assets/AssetManifest.json
+/home/lin/Workspace/Flutter-siva/expense_tracker_app/build/linux/x64/debug/bundle/data/flutter_assets/NativeAssetsManifest.json
+/home/lin/Workspace/Flutter-siva/expense_tracker_app/build/linux/x64/debug/bundle/data/flutter_assets/packages/cupertino_icons/assets/CupertinoIcons.ttf
+/home/lin/Workspace/Flutter-siva/expense_tracker_app/build/linux/x64/debug/bundle/data/flutter_assets/version.json
+/home/lin/Workspace/Flutter-siva/expense_tracker_app/build/linux/x64/debug/bundle/data/flutter_assets/NOTICES.Z
+/home/lin/Workspace/Flutter-siva/expense_tracker_app/build/linux/x64/debug/bundle/data/flutter_assets/fonts/MaterialIcons-Regular.otf
+/home/lin/Workspace/Flutter-siva/expense_tracker_app/build/linux/x64/debug/bundle/data/flutter_assets/kernel_blob.bin
